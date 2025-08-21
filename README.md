@@ -1,0 +1,1 @@
+This is a simple Tic Tac Toe (X-O) game built as a beginner-friendly project. It allows two players to play alternately on a 3x3 grid, automatically detects the winner or a draw, and provides a clean and easy-to-use interface. The project is lightweight, easy to run, and can be extended with additional features like AI opponent, score tracking, or online multiplayer.
